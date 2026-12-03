@@ -4,10 +4,11 @@ If you are changing the schema of your database's schema outside of EF Core' mig
 
 The first number in the version number of this library defines what version of NET framework it works for. e.g. 
 
-- EfCore.SchemaCompare version 10.?.? works with to NET 10. 
-- EfCore.SchemaCompare version  9.?.? works with to NET 9. 
-- EfCore.SchemaCompare version  8.?.? works with to NET 8. 
-- EfCore.SchemaCompare version  7.?.? works with to NET 7 ... an so 
+- EfCore.SchemaCompare version 11.?.? works with .NET 11.
+- EfCore.SchemaCompare version 10.?.? works with NET 10. 
+- EfCore.SchemaCompare version  9.?.? works with NET 9. 
+- EfCore.SchemaCompare version  8.?.? works with NET 8. 
+- EfCore.SchemaCompare version  7.?.? works with NET 7 ... an so 
 
 **WARNING**: Version 8 any above contains a **BREAKING CHANGE**. You need to add the Microsoft.EntityFrameworkCore.Design NuGet to your application when using this library. This is needed as the EfCore.SchemaCompare library now supports multiple database providers does - see [What database providers does it support](https://github.com/JonPSmith/EfCore.SchemaCompare/blob/master/README.md#what-database-providers-does-it-support).
 

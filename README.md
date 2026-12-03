@@ -1,5 +1,7 @@
 # EfCore.SchemaCompare
 
+**Maintenance and package update:** This library is now maintained by ErikEJ. Starting with version 11, install the package as [ErikEJ.EfCore.SchemaCompare](https://www.nuget.org/packages/ErikEJ.EfCore.SchemaCompare/); earlier versions were published as `EfCore.SchemaCompare`.
+
 If you are changing the schema of your database's schema outside of EF Core' migrations, say by using SQL change scripts, then this library can quickly tell you if the a specific database schema and EF Core's `Model` of the database are in step. Versions below 8  this library 
 
 The first number in the version number of this library defines what version of NET framework it works for. e.g. 
@@ -12,7 +14,7 @@ The first number in the version number of this library defines what version of N
 
 **WARNING**: Version 8 any above contains a **BREAKING CHANGE**. You need to add the Microsoft.EntityFrameworkCore.Design NuGet to your application when using this library. This is needed as the EfCore.SchemaCompare library now supports multiple database providers does - see [What database providers does it support](https://github.com/JonPSmith/EfCore.SchemaCompare/blob/master/README.md#what-database-providers-does-it-support).
 
-The EfCore.SchemaCompare library (shortened to EfSchemaCompare in the documentations) is available on [NuGet as EfCore.SchemaCompare](https://www.nuget.org/packages/EfCore.SchemaCompare/) and is an open-source library under the MIT licence. See [ReleaseNotes](https://github.com/JonPSmith/EfCore.SchemaCompare/blob/master/ReleaseNotes.md) for details of changes and information on versions from EF Core 5 onwards.
+The EfCore.SchemaCompare library (shortened to EfSchemaCompare in the documentations) is available on [NuGet as ErikEJ.EfCore.SchemaCompare](https://www.nuget.org/packages/ErikEJ.EfCore.SchemaCompare/) and is an open-source library under the MIT licence. See [ReleaseNotes](https://github.com/ErikEJ/EfCore.SchemaCompare/blob/master/ReleaseNotes.md) for details of changes and information on versions from EF Core 5 onwards.
 
 **TABLE OF CONTENT**
 

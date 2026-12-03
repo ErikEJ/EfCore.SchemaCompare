@@ -34,3 +34,10 @@ jobs:
       # CompareTptContext_WILL_FAIL fails on purpose. It shows that Table-Per-Type is not handled.
       - name: Test
         run: dotnet test Test/Test.csproj --configuration Release --no-build --filter "FullyQualifiedName!~WILL_FAIL"
+
+      - name: Upload NuGet package
+        uses: actions/upload-artifact@v4
+        with:
+          name: nuget-package
+          path: EfSchemaCompare/bin/Release/*.nupkg
+          if-no-files-found: error
